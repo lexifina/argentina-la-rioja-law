@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/la-rioja/acts",
+ "path": "argentina/la-rioja/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Legislatura de la Provincia de La Rioja",
+ "name": "La Rioja",
+ "code": "AR-F",
+ "language": "es",
+ "coverage": "1 acts, 1 dated versions from 2024-07-19 to 2024-07-19; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2024-07-19",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Legislatura de la Provincia de La Rioja.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
